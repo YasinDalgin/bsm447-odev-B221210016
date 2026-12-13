@@ -1,20 +1,29 @@
+// Uygulamanın giriş bileşeni.
+// TemaProvider ve KaydedilenlerProvider tüm ekranları sarar;
+// böylece her ekran temaya ve kaydedilenler listesine erişebilir.
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { KaydedilenlerProvider } from './src/context/KaydedilenlerContext';
+import { TemaProvider, useTema } from './src/context/TemaContext';
+import AnaNavigasyon from './src/navigation/AnaNavigasyon';
 
-export default function App() {
+function Icerik() {
+  const { karanlik } = useTema();
+
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <>
+      {/* Karanlık temada üst bardaki saat/pil yazıları açık renk olsun. */}
+      <StatusBar style={karanlik ? 'light' : 'dark'} />
+      <AnaNavigasyon />
+    </>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default function App() {
+  return (
+    <TemaProvider>
+      <KaydedilenlerProvider>
+        <Icerik />
+      </KaydedilenlerProvider>
+    </TemaProvider>
+  );
+}
