@@ -30,9 +30,13 @@ Sekmelerin başlığındaki anahtar (`src/components/TemaAnahtari.js`) temayı d
 
 ## Ekran görüntüleri
 
-| Liste (aydınlık tema) | Liste (karanlık tema) | Kaydedilenler |
+| Liste | Detay | Kaydedilenler |
 |---|---|---|
-| <img src="ekran-goruntuleri/liste-aydinlik.jpg" width="250"> | <img src="ekran-goruntuleri/liste-karanlik.jpg" width="250"> | <img src="ekran-goruntuleri/kaydedilenler.jpg" width="250"> |
+| <img src="ekran-goruntuleri/liste-aydinlik.jpg" width="250"> | <img src="ekran-goruntuleri/detay.jpg" width="250"> | <img src="ekran-goruntuleri/kaydedilenler.jpg" width="250"> |
+
+Ek kural 7 · aynı liste karanlık temada:
+
+<img src="ekran-goruntuleri/liste-karanlik.jpg" width="250">
 
 ## Bağlantılar
 
