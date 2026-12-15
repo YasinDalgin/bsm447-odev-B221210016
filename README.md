@@ -30,14 +30,14 @@ Sekmelerin başlığındaki anahtar (`src/components/TemaAnahtari.js`) temayı d
 
 ## Ekran görüntüleri
 
-| Liste | Detay | Kaydedilenler |
+| Liste (aydınlık tema) | Liste (karanlık tema) | Kaydedilenler |
 |---|---|---|
-| ![Liste](ekran-goruntuleri/liste.png) | ![Detay](ekran-goruntuleri/detay.png) | ![Kaydedilenler](ekran-goruntuleri/kaydedilenler.png) |
+| <img src="ekran-goruntuleri/liste-aydinlik.jpg" width="250"> | <img src="ekran-goruntuleri/liste-karanlik.jpg" width="250"> | <img src="ekran-goruntuleri/kaydedilenler.jpg" width="250"> |
 
 ## Bağlantılar
 
 - **APK:** _(eas build bağlantısı buraya)_
-- **Ekran kaydı (≤ 1 dk):** _(video bağlantısı buraya)_
+- **Ekran kaydı (≤ 1 dk):** [ekran-goruntuleri/ekran-kaydi.mp4](ekran-goruntuleri/ekran-kaydi.mp4)
 
 ## Çalıştırma
 
