@@ -40,7 +40,7 @@ Ek kural 7 · aynı liste karanlık temada:
 
 ## Bağlantılar
 
-- **APK:** _(eas build bağlantısı buraya)_
+- **APK:** https://expo.dev/accounts/yasindalgn/projects/bsm447-odev-B221210016/builds/c0266520-afe8-4d30-87b6-df3d4b64e762
 - **Ekran kaydı (≤ 1 dk):** [ekran-goruntuleri/ekran-kaydi.mp4](ekran-goruntuleri/ekran-kaydi.mp4)
 
 ## Çalıştırma
